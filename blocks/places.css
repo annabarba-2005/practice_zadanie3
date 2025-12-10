@@ -1,0 +1,30 @@
+.places {
+  padding: 0 70px 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+/* 1024px */
+@media screen and (max-width: 1024px) {
+  .places {
+    padding: 0 48px 72px;
+    gap: 72px;
+  }
+}
+
+/* 768px */
+@media screen and (max-width: 768px) {
+  .places {
+    padding: 0 24px 64px;
+    gap: 56px;
+  }
+}
+
+/* 320px */
+@media screen and (max-width: 425px) {
+  .places {
+    padding: 0 16px 48px;
+    gap: 50px;
+  }
+}

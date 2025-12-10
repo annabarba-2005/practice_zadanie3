@@ -1,0 +1,16 @@
+/* Подключение нормализации и шрифтов */
+@import url('../vendor/normalize.css');
+@import url('../vendor/fonts.css');
+
+/* Подключение блоков */
+@import url('../blocks/page.css');
+@import url('../blocks/content.css');
+@import url('../blocks/header.css');
+@import url('../blocks/lead.css');
+@import url('../blocks/intro.css');
+@import url('../blocks/photo-grid.css');
+@import url('../blocks/places.css');
+@import url('../blocks/place.css');
+@import url('../blocks/cover.css');
+@import url('../blocks/footer.css');
+
